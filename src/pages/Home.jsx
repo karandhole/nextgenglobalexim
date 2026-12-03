@@ -16,8 +16,9 @@ const Home = () => {
       <MainSlider />
       <AboutSection/>
       <OurApproach/>
-      <ProductsSection/>
       <FruitVegetableSlider/>
+      <ProductsSection/>
+      
       <WhyChooseUs/>
       <StatsCounter/>
       <Testimonials/>

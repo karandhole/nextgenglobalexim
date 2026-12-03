@@ -1,173 +1,146 @@
 
-/* =====================================
-   FRUIT & VEGETABLE SLIDER SECTION
-===================================== */
+/* =========================================
+   FRUIT & VEGETABLE SLIDER
+========================================= */
 
 .fruit-slider-section {
-  width: 100%;
-  padding: 90px 5% 85px;
-  background: #f5f8fa;
+  padding: 80px 0;
+  background: #f8faf7;
   overflow: hidden;
-  box-sizing: border-box;
 }
 
 .fruit-slider-container {
-  width: 100%;
+  width: 90%;
   max-width: 1400px;
   margin: 0 auto;
-  box-sizing: border-box;
 }
 
-/* =====================================
-   HEADING
-===================================== */
+/* =========================================
+   SECTION HEADING
+========================================= */
 
 .fruit-slider-heading {
   display: flex;
-  align-items: flex-end;
   justify-content: space-between;
+  align-items: flex-end;
   gap: 30px;
-  margin-bottom: 42px;
+  margin-bottom: 38px;
 }
 
 .fruit-slider-heading-content {
-  flex: 1;
-  min-width: 0;
+  max-width: 680px;
 }
 
 .fruit-slider-eyebrow {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-  color: var(--brand-green);
+  gap: 9px;
+  color: #27834b;
   font-size: 11px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 2px;
+  margin-bottom: 15px;
 }
 
-.fruit-slider-eyebrow span {
-  width: 32px;
-  height: 3px;
-  background: var(--brand-yellow);
+.fruit-eyebrow-line {
+  width: 27px;
+  height: 1px;
+  background: #c6a45b;
 }
 
 .fruit-slider-heading h2 {
-  color: var(--brand-blue);
-  font-size: clamp(30px, 3.5vw, 35px);
+  margin: 0;
+  color: #163d30;
+  font-size: clamp(30px, 4vw, 46px);
   font-weight: 700;
-  letter-spacing: 1px;
-  line-height: 1.2;
-  margin: 0 0 14px;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
 }
 
 .fruit-slider-heading h2 span {
-  color: var(--brand-green);
+  color: #c2a052;
 }
 
-.fruit-slider-heading p {
-  max-width: 620px;
-  color: #64727d;
+.fruit-slider-heading-content p {
+  max-width: 590px;
+  margin: 15px 0 0;
+  color: #707b74;
   font-size: 14px;
   line-height: 1.8;
-  margin: 0;
 }
 
-/* =====================================
-   NAVIGATION BUTTONS
-===================================== */
+/* =========================================
+   SLIDER NAVIGATION
+========================================= */
+
+.fruit-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
 
 .fruit-slider-navigation {
   display: flex;
   align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
-  margin-bottom: 5px;
+  gap: 10px;
 }
 
 .fruit-slider-navigation button {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  border: 1px solid #dce6eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border: 1px solid #dce5dd;
   border-radius: 50%;
-  background: #ffffff;
-  color: var(--brand-blue);
+  background: #fff;
+  color: #173d30;
   cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .fruit-slider-navigation button:hover {
-  background: var(--brand-blue);
-  color: #ffffff;
-  border-color: var(--brand-blue);
-  box-shadow: 0 7px 18px rgba(10, 109, 151, 0.2);
+  background: #173d30;
+  color: #fff;
+  border-color: #173d30;
+  transform: translateY(-3px);
 }
 
-.fruit-slider-navigation button:active {
-  transform: scale(0.95);
-}
-
-/* =====================================
-   SWIPER WIDTH & LAYOUT FIX
-===================================== */
+/* =========================================
+   PRODUCT SLIDER
+========================================= */
 
 .fruit-swiper {
-  display: block;
   width: 100%;
-  max-width: 100%;
-  margin: 0;
-  padding: 8px 2px 28px !important;
-  overflow: hidden !important;
-  box-sizing: border-box;
+  padding: 8px 2px 20px !important;
 }
-
-.fruit-swiper .swiper-wrapper {
-  align-items: stretch;
-}
-
-.fruit-swiper .swiper-slide {
-  height: auto;
-  display: flex;
-  box-sizing: border-box;
-  min-width: 0;
-}
-
-/* =====================================
-   PRODUCT CARD
-===================================== */
 
 .fruit-product-card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
   height: 100%;
-  min-width: 0;
-  background: #ffffff;
-  border: 1px solid #edf1f3;
-  border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 5px 22px rgba(5, 38, 55, 0.055);
-  transition: box-shadow 0.35s ease;
+  background: #fff;
+  border: 1px solid #e9eee9;
+  border-radius: 12px;
+  transition: all 0.35s ease;
 }
 
 .fruit-product-card:hover {
-  box-shadow: 0 14px 35px rgba(5, 38, 55, 0.12);
+  transform: translateY(-6px);
+  border-color: #d9c48c;
+  box-shadow: 0 15px 35px rgba(22, 61, 48, 0.1);
 }
 
-/* =====================================
+/* =========================================
    PRODUCT IMAGE
-===================================== */
+========================================= */
 
 .fruit-product-image {
   position: relative;
   width: 100%;
-  height: 245px;
-  flex-shrink: 0;
+  height: 300px;
   overflow: hidden;
-  background: #edf2f3;
+  background: #edf1eb;
 }
 
 .fruit-product-image img {
@@ -175,48 +148,40 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.7s ease;
+  transition: transform 0.6s ease;
 }
 
 .fruit-product-card:hover .fruit-product-image img {
-  transform: scale(1.06);
+  transform: scale(1.07);
 }
-
-/* =====================================
-   PRODUCT NUMBER
-===================================== */
 
 .fruit-product-number {
   position: absolute;
-  top: 15px;
-  left: 15px;
-  width: 35px;
-  height: 35px;
-  display: grid;
-  place-items: center;
-  background: var(--brand-blue);
-  color: #ffffff;
-  border: 2px solid rgba(255, 255, 255, 0.8);
-  border-radius: 50%;
-  font-size: 10px;
-  font-weight: 800;
+  top: 13px;
+  left: 13px;
   z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.93);
+  color: #173d30;
+  font-size: 11px;
+  font-weight: 700;
 }
-
-/* =====================================
-   IMAGE OVERLAY
-===================================== */
 
 .fruit-product-image-overlay {
   position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: flex-end;
-  padding: 18px;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 30px 14px 13px;
   background: linear-gradient(
-    180deg,
-    transparent 40%,
-    rgba(5, 38, 55, 0.72) 100%
+    to top,
+    rgba(13, 43, 32, 0.72),
+    transparent
   );
   opacity: 0;
   transition: opacity 0.35s ease;
@@ -227,193 +192,582 @@
 }
 
 .fruit-product-image-overlay span {
-  color: #ffffff;
+  color: #fff;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.5px;
 }
 
-/* =====================================
+/* =========================================
    PRODUCT INFORMATION
-===================================== */
+========================================= */
 
 .fruit-product-info {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  padding: 20px 19px 22px;
+  padding: 17px 15px 16px;
 }
 
 .fruit-product-category {
   display: block;
-  color: var(--brand-green);
+  margin-bottom: 10px;
+  color: #a58a4d;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 1px;
-  line-height: 1.5;
   text-transform: uppercase;
-  margin-bottom: 9px;
 }
 
-.fruit-product-info h3 {
-  color: var(--brand-blue);
-  font-size: 17px;
-  font-weight: 800;
-  line-height: 1.4;
-  margin: 0 0 15px;
+/* TITLE + BUTTON SAME ROW */
+
+.fruit-product-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
 }
+
+.fruit-product-title-row h3 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: #193d30;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+/* =========================================
+   SMALL PREMIUM ENQUIRY BUTTON
+========================================= */
+
+.fruit-card-enquiry {
+  position: relative;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border: 1px solid #c9a85c;
+  border-radius: 30px;
+  background: #123d30;
+  color: #f8f4e9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.fruit-card-enquiry svg {
+  width: 13px;
+  height: 13px;
+  color: #e5c778;
+  transition: transform 0.3s ease;
+}
+
+.fruit-card-enquiry:hover {
+  background: linear-gradient(135deg, #c6a45b, #e4c982);
+  color: #123d30;
+  border-color: #c6a45b;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(15, 55, 40, 0.15);
+}
+
+.fruit-card-enquiry:hover svg {
+  color: #123d30;
+  transform: translate(2px, -2px);
+}
+
+.fruit-card-enquiry:focus-visible {
+  outline: 3px solid rgba(198, 164, 91, 0.4);
+  outline-offset: 3px;
+}
+
+/* PRODUCT BOTTOM LINE */
 
 .fruit-product-line {
   display: block;
-  width: 38px;
-  height: 3px;
-  margin-top: auto;
-  background: var(--brand-yellow);
-  transition: width 0.3s ease;
+  width: 35px;
+  height: 2px;
+  margin-top: 15px;
+  background: #c6a45b;
 }
 
-.fruit-product-card:hover .fruit-product-line {
-  width: 65px;
-}
-
-/* =====================================
+/* =========================================
    PAGINATION
-===================================== */
+========================================= */
 
 .fruit-slider-pagination {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
-  margin-top: 24px;
+  gap: 7px;
+  margin-top: 17px;
 }
 
 .fruit-slider-pagination .swiper-pagination-bullet {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   margin: 0 !important;
-  background: #c4d0d5;
+  border-radius: 10px;
+  background: #b9c9bd;
   opacity: 1;
   transition: all 0.3s ease;
 }
 
 .fruit-slider-pagination .swiper-pagination-bullet-active {
-  width: 27px;
-  border-radius: 10px;
-  background: var(--brand-green);
+  width: 25px;
+  background: #1b6543;
 }
 
-/* =====================================
+/* =========================================
    FOOTER
-===================================== */
+========================================= */
 
 .fruit-slider-footer {
-  margin-top: 30px;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.fruit-slider-footer span {
+  width: 35px;
+  height: 1px;
+  background: #c6a45b;
 }
 
 .fruit-slider-footer p {
-  color: #82909b;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.5px;
   margin: 0;
+  color: #7b877e;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  text-align: center;
 }
 
-/* =====================================
-   TABLET RESPONSIVE
-===================================== */
+/* =========================================
+   ENQUIRY MODAL BACKDROP
+========================================= */
 
-@media (max-width: 900px) {
+.fruit-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(8, 25, 18, 0.72);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  animation: fruitBackdropIn 0.3s ease;
+}
+
+@keyframes fruitBackdropIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   ENQUIRY MODAL
+========================================= */
+
+.fruit-enquiry-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.25);
+  animation: fruitModalIn 0.35s ease;
+}
+
+@keyframes fruitModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   MODAL HEADER
+========================================= */
+
+.fruit-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 23px;
+  border-bottom: 1px solid #edf0eb;
+}
+
+.fruit-modal-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.fruit-modal-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 39px;
+  height: 39px;
+  border-radius: 10px;
+  background: #edf5ed;
+  color: #28744b;
+}
+
+.fruit-modal-brand span {
+  color: #173d30;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.fruit-modal-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background: #f3f5f1;
+  color: #365447;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fruit-modal-close:hover {
+  background: #173d30;
+  color: #fff;
+  transform: rotate(90deg);
+}
+
+/* =========================================
+   ENQUIRY FORM
+========================================= */
+
+.fruit-enquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 23px;
+}
+
+.fruit-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.fruit-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.fruit-form-group label {
+  color: #344d40;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fruit-form-group label span {
+  color: #c65a4a;
+}
+
+.fruit-form-group input,
+.fruit-form-group select,
+.fruit-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid #e0e7df;
+  border-radius: 7px;
+  outline: none;
+  background: #fbfcfa;
+  color: #263f32;
+  font-family: inherit;
+  font-size: 12px;
+  transition: all 0.25s ease;
+}
+
+.fruit-form-group input:focus,
+.fruit-form-group select:focus,
+.fruit-form-group textarea:focus {
+  border-color: #7da98a;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(39, 131, 75, 0.08);
+}
+
+.fruit-form-group input::placeholder,
+.fruit-form-group textarea::placeholder {
+  color: #a6b0a8;
+}
+
+.fruit-form-group textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.fruit-form-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 20px;
+  margin-top: 3px;
+  border: 1px solid #c6a45b;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #174a36, #0e3025);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fruit-form-submit:hover {
+  background: linear-gradient(135deg, #c6a45b, #e4c982);
+  color: #153b2d;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(22, 61, 48, 0.15);
+}
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.fruit-modal-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.fruit-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #eaf5ec;
+  color: #27834b;
+}
+
+.fruit-modal-success h3 {
+  margin: 0 0 8px;
+  color: #173d30;
+  font-size: 25px;
+}
+
+.fruit-modal-success p {
+  margin: 0;
+  color: #7b877e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.fruit-success-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 25px;
+  padding: 11px 25px;
+  border: none;
+  border-radius: 6px;
+  background: #173d30;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fruit-success-btn:hover {
+  background: #c6a45b;
+  color: #173d30;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
   .fruit-slider-section {
-    padding: 75px 5%;
+    padding: 65px 0;
+  }
+
+  .fruit-slider-heading {
+    align-items: flex-end;
+    gap: 18px;
   }
 
   .fruit-slider-heading h2 {
-    font-size: 25px;
+    font-size: 34px;
   }
 
   .fruit-product-image {
-    height: 230px;
+    height: 210px;
+  }
+
+  .fruit-product-title-row h3 {
+    font-size: 15px;
   }
 }
 
-/* =====================================
+/* =========================================
    MOBILE RESPONSIVE
-===================================== */
+========================================= */
 
-@media (max-width: 650px) {
+@media (max-width: 600px) {
   .fruit-slider-section {
-    padding: 58px 5% 65px;
+    padding: 50px 0;
+  }
+
+  .fruit-slider-container {
+    width: 92%;
   }
 
   .fruit-slider-heading {
     align-items: flex-start;
-    flex-direction: column;
-    gap: 18px;
     margin-bottom: 25px;
   }
 
   .fruit-slider-heading h2 {
-    font-size: 25px;
+    font-size: 29px;
+    letter-spacing: -0.8px;
   }
 
-  .fruit-slider-heading p {
-    font-size: 13px;
+  .fruit-slider-heading-content p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .fruit-heading-actions {
+    padding-top: 5px;
   }
 
   .fruit-slider-navigation {
-    align-self: flex-end;
-    margin-top: -5px;
+    gap: 6px;
   }
 
   .fruit-slider-navigation button {
-    width: 43px;
-    height: 43px;
-  }
-
-  .fruit-product-image {
-    height: 260px;
-  }
-
-  .fruit-product-info {
-    padding: 18px 16px 20px;
-  }
-
-  .fruit-product-info h3 {
-    font-size: 16px;
-  }
-}
-
-/* =====================================
-   SMALL MOBILE
-===================================== */
-
-@media (max-width: 380px) {
-  .fruit-slider-section {
-    padding-left: 4%;
-    padding-right: 4%;
-  }
-
-  .fruit-slider-heading h2 {
-    font-size: 25px;
+    width: 35px;
+    height: 35px;
   }
 
   .fruit-product-image {
     height: 230px;
   }
+
+  .fruit-product-info {
+    padding: 15px 13px;
+  }
+
+  .fruit-product-title-row h3 {
+    font-size: 15px;
+  }
+
+  .fruit-card-enquiry {
+    padding: 6px 8px;
+    font-size: 9px;
+  }
+
+  .fruit-form-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .fruit-enquiry-modal {
+    max-height: 92vh;
+  }
+
+  .fruit-enquiry-form {
+    padding: 18px;
+    gap: 15px;
+  }
+
+  .fruit-modal-header {
+    padding: 15px 18px;
+  }
+
+  .fruit-slider-footer p {
+    font-size: 9px;
+    letter-spacing: 0.3px;
+  }
 }
 
-/* =====================================
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .fruit-slider-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fruit-heading-actions {
+    align-self: flex-end;
+  }
+
+  .fruit-product-title-row {
+    gap: 5px;
+  }
+
+  .fruit-product-title-row h3 {
+    font-size: 14px;
+  }
+
+  .fruit-card-enquiry {
+    padding: 5px 7px;
+    font-size: 8px;
+  }
+}
+
+/* =========================================
    REDUCED MOTION
-===================================== */
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   .fruit-product-card,
   .fruit-product-image img,
-  .fruit-slider-navigation button,
-  .fruit-product-line,
-  .fruit-product-image-overlay {
+  .fruit-card-enquiry,
+  .fruit-card-enquiry svg,
+  .fruit-slider-navigation button {
     transition: none;
   }
 }
