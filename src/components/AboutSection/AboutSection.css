@@ -277,3 +277,120 @@
     gap: 15px;
   }
 }
+
+
+/* =====================================
+   ABOUT SECTION SCROLL ANIMATION
+===================================== */
+
+/* Initial state - before section enters viewport */
+
+.about-section .about-image-wrapper,
+.about-section .about-content {
+  opacity: 0;
+}
+
+/* Image comes from left */
+
+.about-section.about-animate .about-image-wrapper {
+  animation: aboutImageReveal 1s ease forwards;
+}
+
+@keyframes aboutImageReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-65px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Badge animation */
+
+.about-section.about-animate .about-image-badge {
+  animation: aboutBadgeReveal 0.8s ease 0.6s both;
+}
+
+@keyframes aboutBadgeReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Content comes from right */
+
+.about-section.about-animate .about-content {
+  animation: aboutContentReveal 1s ease 0.2s forwards;
+}
+
+@keyframes aboutContentReveal {
+  from {
+    opacity: 0;
+    transform: translateX(65px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Heading */
+
+.about-section.about-animate .about-content h2 {
+  animation: aboutHeadingReveal 0.8s ease 0.5s both;
+}
+
+@keyframes aboutHeadingReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Bottom button */
+
+.about-section.about-animate .about-bottom {
+  animation: aboutBottomReveal 0.8s ease 0.8s both;
+}
+
+@keyframes aboutBottomReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-section .about-image-wrapper,
+  .about-section .about-content,
+  .about-section.about-animate .about-image-badge,
+  .about-section.about-animate .about-content h2,
+  .about-section.about-animate .about-bottom {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+

@@ -1,11 +1,40 @@
 
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Globe2 } from "lucide-react";
 import "./AboutSection.css";
 
 const AboutSection = () => {
+  const sectionRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      {
+        threshold: 0.2,
+      }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="about-section">
+    <section
+      ref={sectionRef}
+      className={`about-section ${isVisible ? "about-animate" : ""}`}
+    >
       <div className="about-container">
 
         {/* Left Image */}
@@ -30,6 +59,7 @@ const AboutSection = () => {
 
         {/* Right Content */}
         <div className="about-content">
+
           <span className="about-tagline">
             <span></span>
             WHO WE ARE
@@ -58,8 +88,8 @@ const AboutSection = () => {
               Quality • Trust • Global Reach
             </span>
           </div>
-        </div>
 
+        </div>
       </div>
     </section>
   );

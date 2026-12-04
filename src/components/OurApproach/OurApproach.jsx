@@ -1,15 +1,49 @@
 
+import { useEffect, useRef, useState } from "react";
+
 import {
   ArrowUpRight,
   ShieldCheck,
   Handshake,
   Globe2,
 } from "lucide-react";
+
 import "./OurApproach.css";
 
 const OurApproach = () => {
+  const sectionRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  // Trigger animation only once when section enters viewport
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      {
+        threshold: 0.2,
+      }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="approach-section">
+    <section
+      ref={sectionRef}
+      className={`approach-section ${
+        isVisible ? "approach-animate" : ""
+      }`}
+    >
       <div className="approach-container">
 
         {/* LEFT CONTENT */}
@@ -50,6 +84,7 @@ const OurApproach = () => {
               <div className="approach-value-icon">
                 <ShieldCheck size={22} />
               </div>
+
               <div>
                 <h3>Quality First</h3>
                 <span>Care at every stage</span>
@@ -60,6 +95,7 @@ const OurApproach = () => {
               <div className="approach-value-icon">
                 <Handshake size={22} />
               </div>
+
               <div>
                 <h3>Ethical Sourcing</h3>
                 <span>Trust and transparency</span>
@@ -70,6 +106,7 @@ const OurApproach = () => {
               <div className="approach-value-icon">
                 <Globe2 size={22} />
               </div>
+
               <div>
                 <h3>Global Standards</h3>
                 <span>Worldwide commitment</span>
@@ -78,7 +115,9 @@ const OurApproach = () => {
 
           </div>
 
+          {/* BOTTOM CONTENT */}
           <div className="approach-bottom">
+
             <span className="approach-leadership">
               <span className="leadership-dot"></span>
               Led by Mrs. Archana S. Surve
@@ -88,6 +127,7 @@ const OurApproach = () => {
               Know More
               <ArrowUpRight size={18} />
             </a>
+
           </div>
 
         </div>
@@ -103,19 +143,22 @@ const OurApproach = () => {
             />
           </div>
 
-          {/* Floating image label */}
+          {/* FLOATING IMAGE LABEL */}
           <div className="approach-image-label">
+
             <div className="approach-label-icon">
               <Globe2 size={25} />
             </div>
+
             <div>
               <span>OUR COMMITMENT</span>
               <strong>From India to the World</strong>
             </div>
+
           </div>
 
-          {/* Decorative elements */}
-          <div className="approach-image-accent"></div>
+          {/* DECORATIVE ELEMENTS */}
+         
 
           <div className="approach-image-caption">
             <span>01</span>

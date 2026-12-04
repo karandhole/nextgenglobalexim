@@ -15,7 +15,9 @@
   gap: 75px;
 }
 
-/* LEFT CONTENT */
+/* =================================
+   LEFT CONTENT
+================================= */
 
 .approach-content {
   width: 100%;
@@ -64,7 +66,9 @@
   font-weight: 700;
 }
 
-/* CORE VALUES */
+/* =================================
+   CORE VALUES
+================================= */
 
 .approach-values {
   display: grid;
@@ -106,7 +110,9 @@
   line-height: 1.4;
 }
 
-/* BOTTOM */
+/* =================================
+   BOTTOM CONTENT
+================================= */
 
 .approach-bottom {
   display: flex;
@@ -141,6 +147,7 @@
   font-size: 13px;
   font-weight: 800;
   transition: all 0.3s ease;
+  text-decoration: none;
 }
 
 .approach-link:hover {
@@ -148,7 +155,9 @@
   gap: 14px;
 }
 
-/* RIGHT IMAGE - DIFFERENT DESIGN */
+/* =================================
+   RIGHT IMAGE
+================================= */
 
 .approach-visual {
   position: relative;
@@ -171,7 +180,7 @@
 .approach-image img {
   width: 100%;
   height: 100%;
-  object-fit: fill;
+  object-fit: cover;
   transition: transform 0.7s ease;
 }
 
@@ -262,7 +271,230 @@
   font-weight: 700;
 }
 
-/* TABLET */
+/* =================================
+   SCROLL ANIMATIONS
+================================= */
+
+/* Initial hidden state */
+
+.approach-section .approach-content,
+.approach-section .approach-visual {
+  opacity: 0;
+}
+
+/* LEFT CONTENT */
+
+.approach-section.approach-animate .approach-content {
+  animation: approachContentReveal 1s ease forwards;
+}
+
+@keyframes approachContentReveal {
+  from {
+    opacity: 0;
+    transform: translateX(-65px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* EYEBROW */
+
+.approach-section.approach-animate .approach-eyebrow {
+  animation: approachEyebrowReveal 0.7s ease 0.2s both;
+}
+
+@keyframes approachEyebrowReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADING */
+
+.approach-section.approach-animate .approach-content h2 {
+  animation: approachHeadingReveal 0.8s ease 0.35s both;
+}
+
+@keyframes approachHeadingReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PARAGRAPHS */
+
+.approach-section.approach-animate .approach-intro {
+  animation: approachTextReveal 0.8s ease 0.5s both;
+}
+
+.approach-section.approach-animate .approach-description {
+  animation: approachTextReveal 0.8s ease 0.65s both;
+}
+
+@keyframes approachTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CORE VALUES */
+
+.approach-section.approach-animate .approach-values {
+  animation: approachValuesReveal 0.8s ease 0.8s both;
+}
+
+@keyframes approachValuesReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* INDIVIDUAL VALUES */
+
+.approach-section.approach-animate .approach-value:nth-child(1) {
+  animation: approachValueReveal 0.6s ease 0.9s both;
+}
+
+.approach-section.approach-animate .approach-value:nth-child(2) {
+  animation: approachValueReveal 0.6s ease 1.05s both;
+}
+
+.approach-section.approach-animate .approach-value:nth-child(3) {
+  animation: approachValueReveal 0.6s ease 1.2s both;
+}
+
+@keyframes approachValueReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BOTTOM CONTENT */
+
+.approach-section.approach-animate .approach-bottom {
+  animation: approachBottomReveal 0.8s ease 1.3s both;
+}
+
+@keyframes approachBottomReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RIGHT IMAGE */
+
+.approach-section.approach-animate .approach-visual {
+  animation: approachImageReveal 1s ease 0.2s forwards;
+}
+
+@keyframes approachImageReveal {
+  from {
+    opacity: 0;
+    transform: translateX(65px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* FLOATING LABEL */
+
+.approach-section.approach-animate .approach-image-label {
+  animation: approachLabelReveal 0.8s ease 0.9s both;
+}
+
+@keyframes approachLabelReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* IMAGE CAPTION */
+
+.approach-section.approach-animate .approach-image-caption {
+  animation: approachCaptionReveal 0.8s ease 1.1s both;
+}
+
+@keyframes approachCaptionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* GREEN ACCENT */
+
+.approach-section.approach-animate .approach-image-accent {
+  animation: approachAccentReveal 0.7s ease 0.6s both;
+}
+
+@keyframes approachAccentReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 1024px) {
   .approach-section {
@@ -289,7 +521,9 @@
   }
 }
 
-/* MOBILE */
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 768px) {
   .approach-section {
@@ -302,7 +536,7 @@
   }
 
   .approach-content h2 {
-    font-size: clamp(33px, 7vw, 25px);
+    font-size: clamp(25px, 7vw, 33px);
   }
 
   .approach-values {
@@ -322,7 +556,9 @@
   }
 }
 
-/* SMALL MOBILE */
+/* =================================
+   SMALL MOBILE
+================================= */
 
 @media (max-width: 480px) {
   .approach-section {
@@ -331,7 +567,7 @@
 
   .approach-content h2 {
     font-size: 25px;
-    letter-spacing: px;
+    letter-spacing: 0;
   }
 
   .approach-values {
@@ -381,5 +617,28 @@
   .approach-bottom {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+/* =================================
+   REDUCED MOTION ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-section .approach-content,
+  .approach-section .approach-visual,
+  .approach-section .approach-eyebrow,
+  .approach-section .approach-content h2,
+  .approach-section .approach-intro,
+  .approach-section .approach-description,
+  .approach-section .approach-values,
+  .approach-section .approach-value,
+  .approach-section .approach-bottom,
+  .approach-section .approach-image-label,
+  .approach-section .approach-image-caption,
+  .approach-section .approach-image-accent {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
   }
 }
