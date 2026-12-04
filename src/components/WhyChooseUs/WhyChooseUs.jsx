@@ -1,3 +1,6 @@
+
+import { useEffect, useRef, useState } from "react";
+
 import {
   BadgeCheck,
   Globe2,
@@ -31,11 +34,44 @@ const features = [
 ];
 
 const WhyChooseUs = () => {
+  const sectionRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  // Trigger animation only once when section enters viewport
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      {
+        threshold: 0.2,
+      }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="why-choose-section">
+    <section
+      ref={sectionRef}
+      className={`why-choose-section ${
+        isVisible ? "why-choose-animate" : ""
+      }`}
+    >
       <div className="why-choose-container">
 
+        {/* HEADING */}
         <div className="why-choose-heading">
+
           <span className="why-choose-tag">
             WHY CHOOSE NEXTGEN
           </span>
@@ -48,14 +84,20 @@ const WhyChooseUs = () => {
             Your trusted partner for quality products, reliable
             logistics, and international export standards.
           </p>
+
         </div>
 
+        {/* FEATURE CARDS */}
         <div className="why-choose-grid">
+
           {features.map((feature) => {
             const Icon = feature.icon;
 
             return (
-              <div className="why-choose-card" key={feature.id}>
+              <div
+                className="why-choose-card"
+                key={feature.id}
+              >
                 <div className="why-icon">
                   <Icon size={32} strokeWidth={1.8} />
                 </div>
@@ -68,6 +110,7 @@ const WhyChooseUs = () => {
               </div>
             );
           })}
+
         </div>
 
       </div>

@@ -1,7 +1,9 @@
+
 .why-choose-section {
   width: 100%;
   padding: 40px 6%;
   background: #f7fafb;
+  overflow: hidden;
 }
 
 .why-choose-container {
@@ -9,7 +11,9 @@
   margin: 0 auto;
 }
 
-/* Heading */
+/* =================================
+   HEADING
+================================= */
 
 .why-choose-heading {
   text-align: center;
@@ -44,7 +48,9 @@
   line-height: 1.7;
 }
 
-/* Three cards in one line */
+/* =================================
+   FEATURE GRID
+================================= */
 
 .why-choose-grid {
   display: grid;
@@ -52,7 +58,9 @@
   gap: 25px;
 }
 
-/* Feature card */
+/* =================================
+   FEATURE CARD
+================================= */
 
 .why-choose-card {
   position: relative;
@@ -62,9 +70,11 @@
   border: 1px solid #e8eff2;
   box-shadow: 0 8px 30px rgba(10, 55, 75, 0.05);
   overflow: hidden;
-  transition: transform 0.35s ease,
-              box-shadow 0.35s ease,
-              border-color 0.35s ease;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
 }
 
 .why-choose-card:hover {
@@ -73,7 +83,9 @@
   box-shadow: 0 18px 40px rgba(10, 55, 75, 0.11);
 }
 
-/* Icon */
+/* =================================
+   ICON
+================================= */
 
 .why-icon {
   width: 68px;
@@ -94,7 +106,9 @@
   transform: rotate(-5deg);
 }
 
-/* Card content */
+/* =================================
+   CARD CONTENT
+================================= */
 
 .why-choose-card h3 {
   color: #153b4b;
@@ -111,7 +125,9 @@
   margin: 0;
 }
 
-/* Bottom green accent */
+/* =================================
+   BOTTOM GREEN ACCENT
+================================= */
 
 .why-card-line {
   width: 45px;
@@ -126,7 +142,159 @@
   width: 85px;
 }
 
-/* Tablet */
+/* =================================
+   SCROLL ANIMATIONS
+================================= */
+
+/* Initial hidden state */
+
+.why-choose-section .why-choose-heading,
+.why-choose-section .why-choose-card {
+  opacity: 0;
+}
+
+/* HEADING REVEAL */
+
+.why-choose-section.why-choose-animate .why-choose-heading {
+  animation: whyHeadingReveal 1s ease forwards;
+}
+
+@keyframes whyHeadingReveal {
+  from {
+    opacity: 0;
+    transform: translateY(45px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TAG REVEAL */
+
+.why-choose-section.why-choose-animate .why-choose-tag {
+  animation: whyTagReveal 0.7s ease 0.2s both;
+}
+
+@keyframes whyTagReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADING TEXT */
+
+.why-choose-section.why-choose-animate .why-choose-heading h2 {
+  animation: whyTitleReveal 0.8s ease 0.35s both;
+}
+
+@keyframes whyTitleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADING DESCRIPTION */
+
+.why-choose-section.why-choose-animate .why-choose-heading p {
+  animation: whyDescriptionReveal 0.8s ease 0.5s both;
+}
+
+@keyframes whyDescriptionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CARD REVEAL - STAGGERED */
+
+.why-choose-section.why-choose-animate
+.why-choose-card:nth-child(1) {
+  animation: whyCardReveal 0.9s ease 0.5s both;
+}
+
+.why-choose-section.why-choose-animate
+.why-choose-card:nth-child(2) {
+  animation: whyCardReveal 0.9s ease 0.75s both;
+}
+
+.why-choose-section.why-choose-animate
+.why-choose-card:nth-child(3) {
+  animation: whyCardReveal 0.9s ease 1s both;
+}
+
+@keyframes whyCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(55px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CARD ICON REVEAL */
+
+.why-choose-section.why-choose-animate
+.why-choose-card .why-icon {
+  animation: whyIconReveal 0.7s ease 1.1s both;
+}
+
+@keyframes whyIconReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.65) rotate(-15deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+/* BOTTOM LINE REVEAL */
+
+.why-choose-section.why-choose-animate
+.why-card-line {
+  animation: whyLineReveal 0.7s ease 1.3s both;
+}
+
+@keyframes whyLineReveal {
+  from {
+    opacity: 0;
+    width: 0;
+  }
+
+  to {
+    opacity: 1;
+    width: 45px;
+  }
+}
+
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 900px) {
   .why-choose-section {
@@ -139,22 +307,25 @@
   }
 }
 
-/* Mobile */
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 600px) {
   .why-choose-section {
     padding: 55px 5%;
   }
-  .why-choose-heading h2 {
-  color: #153b4b;
-  font-size: clamp(30px, 4vw, 25px);
-  font-weight: 750;
-  line-height: 1.2;
-  margin-bottom: 15px;
-}
 
   .why-choose-heading {
     margin-bottom: 35px;
+  }
+
+  .why-choose-heading h2 {
+    font-size: 25px;
+  }
+
+  .why-choose-heading p {
+    font-size: 14px;
   }
 
   .why-choose-grid {
@@ -168,5 +339,23 @@
 
   .why-choose-card h3 {
     font-size: 19px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .why-choose-section .why-choose-heading,
+  .why-choose-section .why-choose-card,
+  .why-choose-section .why-icon,
+  .why-choose-section .why-card-line,
+  .why-choose-section .why-choose-tag,
+  .why-choose-section .why-choose-heading h2,
+  .why-choose-section .why-choose-heading p {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
   }
 }
