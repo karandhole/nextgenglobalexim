@@ -54,17 +54,18 @@
   font-size: clamp(30px, 4vw, 46px);
   font-weight: 700;
   line-height: 1.15;
-  letter-spacing: -1.5px;
+  letter-spacing: -0.5px;
 }
 
 .fruit-slider-heading h2 span {
-  color: #c2a052;
+  color: #574519;
 }
 
 .fruit-slider-heading-content p {
   max-width: 590px;
   margin: 15px 0 0;
-  color: #707b74;
+  color: #0c0d0c;
+  font-weight: 500;
   font-size: 14px;
   line-height: 1.8;
 }

@@ -43,7 +43,7 @@ const MissionVision = () => {
           <article className="mvv-modern-card mission-card">
 
             <div className="mvv-card-top">
-              <span className="mvv-number">01 / 03</span>
+             
               <span className="mvv-card-tag">OUR PURPOSE</span>
             </div>
 
@@ -84,7 +84,7 @@ const MissionVision = () => {
           <article className="mvv-modern-card vision-card">
 
             <div className="mvv-card-top">
-              <span className="mvv-number">02 / 03</span>
+          
               <span className="mvv-card-tag">OUR AMBITION</span>
             </div>
 
@@ -127,7 +127,7 @@ const MissionVision = () => {
           <article className="mvv-modern-card values-card">
 
             <div className="mvv-card-top">
-              <span className="mvv-number">03 / 03</span>
+             
               <span className="mvv-card-tag">OUR BELIEFS</span>
             </div>
 
@@ -179,18 +179,7 @@ const MissionVision = () => {
 
         </div>
 
-        {/* BOTTOM STATEMENT */}
-        <div className="mvv-bottom-line">
-          <div className="mvv-bottom-icon">
-            <Globe2 size={22} />
-          </div>
-
-          <p>
-            One Vision. One Commitment. <strong>Connecting India to the World.</strong>
-          </p>
-
-          <div className="mvv-bottom-decoration"></div>
-        </div>
+       
 
       </div>
     </section>
