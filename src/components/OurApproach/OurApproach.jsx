@@ -161,7 +161,7 @@ const OurApproach = () => {
          
 
           <div className="approach-image-caption">
-            <span>01</span>
+        
             <p>Responsible sourcing. Reliable exports.</p>
           </div>
 
